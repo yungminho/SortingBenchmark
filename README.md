@@ -3,7 +3,7 @@
 ## Opis projektu
 Projekt ten jest narzędziem do profilowania i analizy wydajności klasycznych algorytmów sortowania. 
 Został napisany w języku Fortran i w praktyce ukazuje różnice w złożoności obliczeniowej między prostymi metodami 
-(${O}(N^2)$) a bardziej zaawansowanymi algorytmami (${O}(N \\log N)$).
+(O(N<sup>2</sup>)) a bardziej zaawansowanymi algorytmami (O(N log N)).
 
 W ramach benchmarku zaimplementowano trzy algorytmy:
 - **Bubble Sort** (Sortowanie bąbelkowe)
